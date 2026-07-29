@@ -7,7 +7,7 @@ I build small, focused open-source tools that remove one concrete pain each.
 | Project | What it does |
 |---|---|
 | [eye-exercise-reminder](https://github.com/Topicspot/eye-exercise-reminder) | Windows tray app that reminds you to rest your eyes (20-20-20 rule), multilingual |
-| [skillscan](https://github.com/Topicspot/skillscan) | Security scanner for AI agent skills & MCP servers — coming soon |
+| [skillfrisk](https://github.com/Topicspot/skillfrisk) | Static security scanner for AI-agent skills & MCP servers — on [PyPI](https://pypi.org/project/skillfrisk/), CLI + GitHub Action |
 
 ## ☕ Support the author
 
